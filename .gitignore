@@ -1,0 +1,49 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter and Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+
+# Databases and private records
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*BACKUP*/
+*safety_backup*
+.flutter-plugins-dependencies
+
+# Backend backup copies
+backend/*.before_*
+backend/*.backup_*
+
+# Source code backups
+*.backup_*
+*.before_*
+*.text_working_backup
+*.voice_crash_backup
+*.plist.backup
